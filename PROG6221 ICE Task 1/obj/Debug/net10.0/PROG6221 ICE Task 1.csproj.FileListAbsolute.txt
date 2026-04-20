@@ -1,0 +1,14 @@
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.AssemblyInfoInputs.cache
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.AssemblyInfo.cs
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.csproj.CoreCompileInputs.cache
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\bin\Debug\net10.0\PROG6221 ICE Task 1.exe
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\bin\Debug\net10.0\PROG6221 ICE Task 1.deps.json
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\bin\Debug\net10.0\PROG6221 ICE Task 1.runtimeconfig.json
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\bin\Debug\net10.0\PROG6221 ICE Task 1.dll
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\bin\Debug\net10.0\PROG6221 ICE Task 1.pdb
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.dll
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\refint\PROG6221 ICE Task 1.dll
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.pdb
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\PROG6221 ICE Task 1.genruntimeconfig.cache
+C:\Users\lab_services_student\source\repos\PROG6221 ICE Task 1\obj\Debug\net10.0\ref\PROG6221 ICE Task 1.dll
